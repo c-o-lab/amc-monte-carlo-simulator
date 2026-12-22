@@ -21,15 +21,16 @@ A Python script that models math contest (AMC 10/12) score distributions using p
 ##  Preview:
 
 AIME Qualification Rate (%) via AMC 12 by Strategy over 10,000 iterations per cell
-
-<img width="519" height="420" alt="image" src="https://github.com/user-attachments/assets/58502f5f-408e-4df1-85e8-c82dc9c9297a" />
+<img width="519" height="420" alt="image" src="https://github.com/user-attachments/assets/3ac2aabc-7f13-44ac-87b1-fd13f180138c" />
 
 
 ## MAA Official Distribution:
-<img width="1327" height="428" alt="MAA Distribution" src="https://github.com/user-attachments/assets/6e87852e-9437-4888-bcf5-4883c1e24cae" />
+<img width="1327" height="428" alt="image" src="https://github.com/user-attachments/assets/47aae254-08af-438e-9751-a8e933e07579" />
+
 
 ## Simulation Output (100,000 Iterations):
-<img width="1160" height="329" alt="Simulation Distribution" src="https://github.com/user-attachments/assets/465cb615-8e0a-4ae6-9865-0afe68bc36c1" />
+<img width="1161" height="331" alt="image" src="https://github.com/user-attachments/assets/46741941-824a-4e78-9a58-3725e7325722" />
+
 
 
 ##  Key Features
