@@ -74,7 +74,8 @@ MAA 2026 AMC 10 A:
 *Average score of 62.39, AIME qualification 5-10% (closer to 10%).
 
 My simulation:
-<img width="1160" height="329" alt="image" src="https://github.com/user-attachments/assets/465cb615-8e0a-4ae6-9865-0afe68bc36c1" />
+<img width="1161" height="331" alt="image" src="https://github.com/user-attachments/assets/612db730-2288-489f-823c-1d229f22f180" />
+
 
 -Shorter left tail => see Limitations section
 
@@ -114,10 +115,12 @@ Data & Visualizations:
 
 ### AMC10:
 
-<img width="504" height="439" alt="image" src="https://github.com/user-attachments/assets/67f66ae2-7ba5-4794-a0da-9546588bfb79" />
+<img width="504" height="439" alt="image" src="https://github.com/user-attachments/assets/d52c7ad1-fe94-49c3-94b4-845b4bc6b3a7" />
 
 
-<img width="528" height="445" alt="image" src="https://github.com/user-attachments/assets/e3cdd0dd-2d87-47ab-983e-4748a094eef3" />
+
+<img width="528" height="445" alt="image" src="https://github.com/user-attachments/assets/69842b64-06c2-406e-992a-b6d3f2de2ae0" />
+
 
 AMC10 Score Average by Strategy
 
@@ -184,13 +187,13 @@ AMC 10 AIME Qualification Rate (%) by Strategy
 
 ### AMC 12:
 
-<img width="503" height="443" alt="image" src="https://github.com/user-attachments/assets/dfc71a4e-bcc8-4816-ab47-bcb05219ed9c" />
+<img width="503" height="443" alt="image" src="https://github.com/user-attachments/assets/6892d8dc-0996-40a8-b7bc-07a1e931cb25" />
 
 
 _______
 
 AIME Qualification Rate (%) via AMC 12 by Strategy over 10,000 iterations per cell
-<img width="519" height="420" alt="image" src="https://github.com/user-attachments/assets/58502f5f-408e-4df1-85e8-c82dc9c9297a" />
+<img width="579" height="443" alt="image" src="https://github.com/user-attachments/assets/5faaf95d-a966-4bb1-aba1-69ff390c2f6b" />
 
 AMC 12 Score Average by Strategy
 
@@ -395,6 +398,4 @@ https://www.desmos.com/calculator/xbnczxi87t
 
 Preview:
 
-
-<img width="402" height="379" alt="image" src="https://github.com/user-attachments/assets/8b9ae2e9-76a4-40e2-8271-717b2ad0a4ec" />
-
+<img width="402" height="379" alt="image" src="https://github.com/user-attachments/assets/8a926d65-fb51-4dfa-bc9d-da57466feb06" />
