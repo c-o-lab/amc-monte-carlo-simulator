@@ -380,8 +380,6 @@ Using reverse parameter optimization, the simulation successfully converged on s
 
 -Time constraints and management/pacing is not considered
 
--Questions in same section have same difficulty => though it doesn't matter much because it will produce similar data to if the data just had that difficulty as the average
-
 In the future, I may explore:
 
 -Time allocation & decision theory
