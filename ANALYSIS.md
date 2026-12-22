@@ -68,7 +68,8 @@ Within the simulation, optimized blind guessing will lower average performance o
 ## III. MAA vs Simulation Comparison
 
 MAA 2026 AMC 10 A:
-<img width="1327" height="428" alt="image" src="https://github.com/user-attachments/assets/6e87852e-9437-4888-bcf5-4883c1e24cae" />
+<img width="1327" height="428" alt="image" src="https://github.com/user-attachments/assets/1200d66f-b0a9-46a1-ad9a-95c33613c2a7" />
+
 
 *Average score of 62.39, AIME qualification 5-10% (closer to 10%).
 
