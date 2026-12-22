@@ -17,7 +17,7 @@ V. Experimental Design, Data & Visualizations
 
 VI. Data Analysis
 
-VII. Mathematical Explanation (and more on cliffs)
+VII. Mathematical Explanation
 
 VIII. Conclusions & Key Findings
 
@@ -303,55 +303,13 @@ For an AIME cutoff $C$ ($100$ for AMC 10, $85$ for AMC 12) and $a$ attempted que
 3. Maximum blind guesses before crossing the cliff:
    $$g_{\max} = (25 - a) - b_{\min}$$
 
-Because trading 4 blanks for guesses drops the score by $4 \times 1.5 = 6$ points, the exact value of 1 correct answer, the optimal guess count always cycles in the aforementioned 3-2-1-0 pattern (see VI. Data Analysis).
+3-2-1-0 Pattern
 
-For example, at 15 attempts on the AMC 10 (all correct):
-- 0 guesses, 10 blanks: $15(6) + 10(1.5) = 105.0$ (qualifies with no room to spare; any miss drops the score to 99.0 and fails to qualify)
-- 3 guesses, 7 blanks: $15(6) + 7(1.5) = 100.5$ (qualifies, sitting right above the 100 cutoff)
-- 4 guesses, 6 blanks: $15(6) + 6(1.5) = 99.0$ (misses cutoff and requires $16$ correct instead; dropping below the cutoff represents the 'cliff,' where you can no longer afford a single miss on your 15 attempts)
+AMC 10 (Cutoff: 100)$k = 15$, $g = 3 \implies 15(6) + 7(1.5) = 100.5$$k = 16$, $g = 2 \implies 16(6) + 7(1.5) = 106.5$$k = 17$, $g = 1 \implies 17(6) + 7(1.5) = 112.5$$k = 18$, $g = 0 \implies 18(6) + 7(1.5) = 118.5$
 
-About cliffs:
+AMC 12 (Cutoff: 85)$k = 12$, $g = 3 \implies 12(6) + 10(1.5) = 87.0$$k = 13$, $g = 2 \implies 13(6) + 10(1.5) = 93.0$$k = 14$, $g = 1 \implies 14(6) + 10(1.5) = 99.0$$k = 15$, $g = 0 \implies 15(6) + 10(1.5) = 105.0$
 
-The formula for $g_{\max}$ above only locates the first cliff (Level 0, $g_0$). Because trading 4 blanks for 4 blind guesses drops the blank score by $4(1.5) = 6$ points (the exact value of 1 correct answer), cliffs repeat periodically in levels (generations) $n = 0, 1, 2, \dots$:
-
-$$g_n = g_0 + 4n \qquad \text{and} \qquad k_n = k_0 + n$$
-
-(subject to the physical limit $g_n \le 25 - a$, since you cannot guess more questions than remain unattempted).
-
-Crossing from $g_n$ to $g_n + 1$ pushes the score for $k_n$ correct answers just below the cutoff $C$, forcing the student to hit $k_{n+1} = k_n + 1$ correct answers instead:
-
-- Before the cliff ($g_n$): $6k_n + 1.5(25 - a - g_n) \ge C$ (qualifies with $k_n$ correct)
-- After the cliff ($g_n + 1$): $6k_n + 1.5(25 - a - g_n - 1) < C$ (misses cutoff; requires $k_n + 1$ correct)
-
-Whether crossing a cliff hurts or helps your peak odds in the next level depends on distance from the cutoff and how your solve probability compares to a 20% blind guess:
-
-- Near the cutoff (e.g., AMC 10, 19 to 21 attempts): Each level generally has a lower peak than the last, because trading 4 guaranteed blanks (6 points) for 4 blind guesses (expected value $4 \times 0.2 \times 6 = 4.8$ points) is a net loss when you already have a realistic shot at qualifying. For a student who can still beat 20% odds on late problems, maximizing attempts and stopping at the 3-2-1-0 cliff yields the highest qualification rate.
-- Far below the cutoff (e.g., AMC 12, 11 attempts): Each level can peak higher than the last, because blank-point safety cannot reach the cutoff on its own. Once expected score drops well below $C$, additional guesses inject variance that lets the upper tail of the score distribution clear the threshold.
-
-## More on Cliff Generations and Fading
-
-Why generations exist (the blank-to-correct trade):
-
-Each generation is separated by a trade of 4 blanks for 4 blind guesses. Dropping 4 blanks removes $4(1.5) = 6$ guaranteed points, which is the exact value of 1 correct answer. In the scoring equation $\text{Score} = 6k + 1.5b$, removing 4 blanks reduces $b$ by 4, forcing $k$ to increase by 1 to stay at or above the cutoff $C$:
-
-$$6(k + 1) + 1.5(b - 4) = 6k + 6 + 1.5b - 6 = 6k + 1.5b$$
-
-Because the net score is identical, the entire cutoff boundary repeats in exact periods of 4 guesses. Moving from generation $n$ to generation $n + 1$ shifts the cliff position by $+4$ guesses and increases the required number of correct answers by $+1$.
-
-Comparing generations by distance from the cutoff:
-
-Crossing a cliff trades 4 guaranteed blank points ($6$ points) for 4 blind guesses (expected value $4 \times 0.2 \times 6 = 4.8$ points), creating an average loss of $1.2$ points per cycle. Even though the average score drops with every generation, the qualification rate behaves in two distinct ways:
-
-- Near the cutoff (e.g., AMC 10 at 19 attempts): The student is already close enough to qualify on skill alone. Trading guaranteed blank points for blind-guess variance is usually a bad deal, so each new generation tends to peak lower than the previous one.
-- Far below the cutoff (e.g., AMC 12 at 11 attempts): The student's expected score is too low for blank-point safety to matter. Crossing into higher generations increases score variance, widening the upper tail of the distribution so that each successive generation can actually peak higher than the last (2.89% at 1 guess, 4.68% at 5 guesses, 4.88% at 9 guesses, 6.01% at 13 guesses).
-
-Why the cliffs and diagonal streaks abruptly stop or fade:
-
-Mathematically, the 4-guess cliff cycle never stops repeating. On the heatmap, however, the bright diagonal streaks (lines of constant blank count, $b = 25 - a - g$) eventually terminate or dissolve into noise for three reasons:
-
-- The 25-question physical wall ($a + g = 25$): Because a student cannot guess more questions than remain unattempted, every column ends at $g = 25 - a$. Any diagonal streak of constant blanks stops immediately when it hits the boundary where 0 blanks remain.
-- Probability collapse at low attempts: Moving left on the table means attempting fewer problems and relying on more blind guesses. Even though the 1.5-point cliff still exists mathematically, reaching the required $k$ correct answers demands an increasingly unlikely streak of 1-in-5 blind guesses. The binomial tail probability shrinks toward 0%, causing the bright streak to fade smoothly into the background.
-- The Monte Carlo noise floor: With 100,000 iterations, each 0.01% corresponds to just 10 simulated students. Once qualification rates drop below roughly 0.5%, random sampling variance becomes comparable in size to the discrete drop at the cliff itself. At that point, the sharp cliff edges visually break apart into faint speckles rather than clean diagonal lines.
+Each one is just above a multiple of 6 above the cutoff, maintaining a buffer equal to if there was no guessing
 
 ## VIII. Conclusion
 
