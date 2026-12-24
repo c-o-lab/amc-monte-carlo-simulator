@@ -305,9 +305,17 @@ For an AIME cutoff $C$ ($100$ for AMC 10, $85$ for AMC 12) and $a$ attempted que
 
 3-2-1-0 Pattern
 
-AMC 10 (Cutoff: 100)$k = 15$, $g = 3 \implies 15(6) + 7(1.5) = 100.5$$k = 16$, $g = 2 \implies 16(6) + 7(1.5) = 106.5$$k = 17$, $g = 1 \implies 17(6) + 7(1.5) = 112.5$$k = 18$, $g = 0 \implies 18(6) + 7(1.5) = 118.5$
+### AMC 10 (Cutoff: 100)
+* $k = 15$, $g = 3 \implies 15(6) + 7(1.5) = 100.5$
+* $k = 16$, $g = 2 \implies 16(6) + 7(1.5) = 106.5$
+* $k = 17$, $g = 1 \implies 17(6) + 7(1.5) = 112.5$
+* $k = 18$, $g = 0 \implies 18(6) + 7(1.5) = 118.5$
 
-AMC 12 (Cutoff: 85)$k = 12$, $g = 3 \implies 12(6) + 10(1.5) = 87.0$$k = 13$, $g = 2 \implies 13(6) + 10(1.5) = 93.0$$k = 14$, $g = 1 \implies 14(6) + 10(1.5) = 99.0$$k = 15$, $g = 0 \implies 15(6) + 10(1.5) = 105.0$
+### AMC 12 (Cutoff: 85)
+* $k = 12$, $g = 3 \implies 12(6) + 10(1.5) = 87.0$
+* $k = 13$, $g = 2 \implies 13(6) + 10(1.5) = 93.0$
+* $k = 14$, $g = 1 \implies 14(6) + 10(1.5) = 99.0$
+* $k = 15$, $g = 0 \implies 15(6) + 10(1.5) = 105.0$
 
 Each one is just above a multiple of 6 above the cutoff, maintaining a buffer equal to if there was no guessing
 
